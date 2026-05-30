@@ -1,0 +1,1814 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Handwriting font sheet</title>
+    <style>
+      @page { size: A4; margin: 0; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #f1f1ee;
+        color: #111;
+        font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+      }
+      .sheet-page {
+        position: relative;
+        width: 210mm;
+        height: 297mm;
+        margin: 0 auto 10mm;
+        overflow: hidden;
+        background: #fffdf8;
+        page-break-after: always;
+      }
+      .sheet-header {
+        position: absolute;
+        left: 10mm;
+        top: 12mm;
+        right: 10mm;
+        height: 24mm;
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        border-bottom: 0.35mm solid #111;
+      }
+      .sheet-header h1 {
+        margin: 0 0 2mm;
+        font-size: 13pt;
+        line-height: 1.1;
+        letter-spacing: 0;
+      }
+      .sheet-header p {
+        margin: 0;
+        max-width: 132mm;
+        color: #555;
+        font-size: 7.5pt;
+        line-height: 1.35;
+      }
+      .page-number {
+        color: #555;
+        font-size: 8pt;
+        line-height: 1.2;
+        white-space: nowrap;
+      }
+      .grid-layer { position: absolute; inset: 0; }
+      .glyph-cell {
+        position: absolute;
+        border: 0.28mm solid #9d9a91;
+        border-radius: 1.4mm;
+        background:
+          linear-gradient(90deg, transparent calc(50% - 0.1mm), rgba(120, 120, 120, 0.14) calc(50% - 0.1mm), rgba(120, 120, 120, 0.14) calc(50% + 0.1mm), transparent calc(50% + 0.1mm)),
+          #fffefa;
+      }
+      .glyph-label {
+        position: absolute;
+        top: 2.2mm;
+        left: 2.5mm;
+        color: #6f6a60;
+        font-size: 15pt;
+        font-weight: 700;
+        line-height: 1;
+      }
+      .glyph-code {
+        position: absolute;
+        top: 2.7mm;
+        right: 2.5mm;
+        color: #aaa69c;
+        font-size: 5.6pt;
+        line-height: 1;
+      }
+      .guide {
+        position: absolute;
+        left: 2.5mm;
+        right: 2.5mm;
+        border-top: 0.2mm solid rgba(80, 80, 80, 0.34);
+      }
+      .guide.cap { top: 15mm; }
+      .guide.x-height {
+        top: 24mm;
+        border-top-style: dashed;
+        border-top-color: rgba(80, 80, 80, 0.24);
+      }
+      .guide.baseline {
+        top: 34mm;
+        border-top-color: rgba(45, 45, 45, 0.48);
+      }
+      .guide.descender {
+        top: 41mm;
+        border-top-style: dashed;
+        border-top-color: rgba(80, 80, 80, 0.22);
+      }
+      .space-brackets {
+        position: absolute;
+        top: 16mm;
+        left: 7mm;
+        right: 7mm;
+        height: 20mm;
+        display: flex;
+        justify-content: space-between;
+      }
+      .space-brackets span {
+        width: 0;
+        height: 100%;
+        border-left: 0.35mm solid rgba(80, 80, 80, 0.3);
+      }
+      .space-note {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 7mm;
+        color: #aaa69c;
+        font-size: 6pt;
+        line-height: 1;
+        text-align: center;
+        text-transform: uppercase;
+      }
+      .sample-row {
+        position: absolute;
+        border: 0.28mm solid #9d9a91;
+        border-radius: 1.4mm;
+        background: #fffefa;
+      }
+      .sample-label {
+        position: absolute;
+        top: 1.8mm;
+        left: 2.8mm;
+        color: #817b70;
+        font-size: 7.5pt;
+        line-height: 1;
+      }
+      .sample-guide {
+        position: absolute;
+        left: 2.8mm;
+        right: 2.8mm;
+        border-top: 0.2mm solid rgba(80, 80, 80, 0.26);
+      }
+      .sample-guide.cap { top: 8mm; }
+      .sample-guide.x-height {
+        top: 13mm;
+        border-top-style: dashed;
+        border-top-color: rgba(80, 80, 80, 0.18);
+      }
+      .sample-guide.baseline {
+        top: calc(100% - 9mm);
+        border-top-color: rgba(45, 45, 45, 0.44);
+      }
+      .sample-guide.descender {
+        top: calc(100% - 4mm);
+        border-top-style: dashed;
+        border-top-color: rgba(80, 80, 80, 0.18);
+      }
+      @media print {
+        body { background: #fff; }
+        .sheet-page { margin: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    
+      <article class="sheet-page" data-page="1">
+        
+    <header class="sheet-header">
+      <div>
+        <h1>Handwriting font sheet</h1>
+        <p>Lowercase - write each glyph once in black ink</p>
+      </div>
+      <div class="page-number">Page 1 / 7</div>
+    </header>
+  
+        <div class="grid-layer">
+      <section class="glyph-cell" style="left:10mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">a</div>
+        <div class="glyph-code">U+0061</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">b</div>
+        <div class="glyph-code">U+0062</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">c</div>
+        <div class="glyph-code">U+0063</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">d</div>
+        <div class="glyph-code">U+0064</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">e</div>
+        <div class="glyph-code">U+0065</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">f</div>
+        <div class="glyph-code">U+0066</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">g</div>
+        <div class="glyph-code">U+0067</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">h</div>
+        <div class="glyph-code">U+0068</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">i</div>
+        <div class="glyph-code">U+0069</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">j</div>
+        <div class="glyph-code">U+006A</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">k</div>
+        <div class="glyph-code">U+006B</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">l</div>
+        <div class="glyph-code">U+006C</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">m</div>
+        <div class="glyph-code">U+006D</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">n</div>
+        <div class="glyph-code">U+006E</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">o</div>
+        <div class="glyph-code">U+006F</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">p</div>
+        <div class="glyph-code">U+0070</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">q</div>
+        <div class="glyph-code">U+0071</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">r</div>
+        <div class="glyph-code">U+0072</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">s</div>
+        <div class="glyph-code">U+0073</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">t</div>
+        <div class="glyph-code">U+0074</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">u</div>
+        <div class="glyph-code">U+0075</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">v</div>
+        <div class="glyph-code">U+0076</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">w</div>
+        <div class="glyph-code">U+0077</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">x</div>
+        <div class="glyph-code">U+0078</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">y</div>
+        <div class="glyph-code">U+0079</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    </div>
+      </article>
+    
+      <article class="sheet-page" data-page="2">
+        
+    <header class="sheet-header">
+      <div>
+        <h1>Handwriting font sheet</h1>
+        <p>Lowercase / Uppercase - write each glyph once in black ink</p>
+      </div>
+      <div class="page-number">Page 2 / 7</div>
+    </header>
+  
+        <div class="grid-layer">
+      <section class="glyph-cell" style="left:10mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">z</div>
+        <div class="glyph-code">U+007A</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">A</div>
+        <div class="glyph-code">U+0041</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">B</div>
+        <div class="glyph-code">U+0042</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">C</div>
+        <div class="glyph-code">U+0043</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">D</div>
+        <div class="glyph-code">U+0044</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">E</div>
+        <div class="glyph-code">U+0045</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">F</div>
+        <div class="glyph-code">U+0046</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">G</div>
+        <div class="glyph-code">U+0047</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">H</div>
+        <div class="glyph-code">U+0048</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">I</div>
+        <div class="glyph-code">U+0049</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">J</div>
+        <div class="glyph-code">U+004A</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">K</div>
+        <div class="glyph-code">U+004B</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">L</div>
+        <div class="glyph-code">U+004C</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">M</div>
+        <div class="glyph-code">U+004D</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">N</div>
+        <div class="glyph-code">U+004E</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">O</div>
+        <div class="glyph-code">U+004F</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">P</div>
+        <div class="glyph-code">U+0050</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Q</div>
+        <div class="glyph-code">U+0051</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">R</div>
+        <div class="glyph-code">U+0052</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">S</div>
+        <div class="glyph-code">U+0053</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">T</div>
+        <div class="glyph-code">U+0054</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">U</div>
+        <div class="glyph-code">U+0055</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">V</div>
+        <div class="glyph-code">U+0056</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">W</div>
+        <div class="glyph-code">U+0057</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">X</div>
+        <div class="glyph-code">U+0058</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    </div>
+      </article>
+    
+      <article class="sheet-page" data-page="3">
+        
+    <header class="sheet-header">
+      <div>
+        <h1>Handwriting font sheet</h1>
+        <p>Uppercase / Digits / Punctuation - write each glyph once in black ink</p>
+      </div>
+      <div class="page-number">Page 3 / 7</div>
+    </header>
+  
+        <div class="grid-layer">
+      <section class="glyph-cell" style="left:10mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Y</div>
+        <div class="glyph-code">U+0059</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Z</div>
+        <div class="glyph-code">U+005A</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">0</div>
+        <div class="glyph-code">U+0030</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">1</div>
+        <div class="glyph-code">U+0031</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">2</div>
+        <div class="glyph-code">U+0032</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">3</div>
+        <div class="glyph-code">U+0033</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">4</div>
+        <div class="glyph-code">U+0034</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">5</div>
+        <div class="glyph-code">U+0035</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">6</div>
+        <div class="glyph-code">U+0036</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">7</div>
+        <div class="glyph-code">U+0037</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">8</div>
+        <div class="glyph-code">U+0038</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">9</div>
+        <div class="glyph-code">U+0039</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">.</div>
+        <div class="glyph-code">U+002E</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">,</div>
+        <div class="glyph-code">U+002C</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">:</div>
+        <div class="glyph-code">U+003A</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">;</div>
+        <div class="glyph-code">U+003B</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">!</div>
+        <div class="glyph-code">U+0021</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">?</div>
+        <div class="glyph-code">U+003F</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">'</div>
+        <div class="glyph-code">U+0027</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">&quot;</div>
+        <div class="glyph-code">U+0022</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">`</div>
+        <div class="glyph-code">U+0060</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">‘</div>
+        <div class="glyph-code">U+2018</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">’</div>
+        <div class="glyph-code">U+2019</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">“</div>
+        <div class="glyph-code">U+201C</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">”</div>
+        <div class="glyph-code">U+201D</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    </div>
+      </article>
+    
+      <article class="sheet-page" data-page="4">
+        
+    <header class="sheet-header">
+      <div>
+        <h1>Handwriting font sheet</h1>
+        <p>Punctuation / Symbols - write each glyph once in black ink</p>
+      </div>
+      <div class="page-number">Page 4 / 7</div>
+    </header>
+  
+        <div class="grid-layer">
+      <section class="glyph-cell" style="left:10mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">-</div>
+        <div class="glyph-code">U+002D</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">–</div>
+        <div class="glyph-code">U+2013</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">—</div>
+        <div class="glyph-code">U+2014</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">_</div>
+        <div class="glyph-code">U+005F</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">(</div>
+        <div class="glyph-code">U+0028</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">)</div>
+        <div class="glyph-code">U+0029</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">[</div>
+        <div class="glyph-code">U+005B</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">]</div>
+        <div class="glyph-code">U+005D</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">{</div>
+        <div class="glyph-code">U+007B</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">}</div>
+        <div class="glyph-code">U+007D</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">/</div>
+        <div class="glyph-code">U+002F</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">\</div>
+        <div class="glyph-code">U+005C</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">|</div>
+        <div class="glyph-code">U+007C</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">…</div>
+        <div class="glyph-code">U+2026</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">•</div>
+        <div class="glyph-code">U+2022</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">@</div>
+        <div class="glyph-code">U+0040</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">#</div>
+        <div class="glyph-code">U+0023</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">&amp;</div>
+        <div class="glyph-code">U+0026</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">*</div>
+        <div class="glyph-code">U+002A</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">+</div>
+        <div class="glyph-code">U+002B</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">=</div>
+        <div class="glyph-code">U+003D</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">&lt;</div>
+        <div class="glyph-code">U+003C</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">&gt;</div>
+        <div class="glyph-code">U+003E</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">%</div>
+        <div class="glyph-code">U+0025</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">‰</div>
+        <div class="glyph-code">U+2030</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    </div>
+      </article>
+    
+      <article class="sheet-page" data-page="5">
+        
+    <header class="sheet-header">
+      <div>
+        <h1>Handwriting font sheet</h1>
+        <p>Symbols / German and accents - write each glyph once in black ink</p>
+      </div>
+      <div class="page-number">Page 5 / 7</div>
+    </header>
+  
+        <div class="grid-layer">
+      <section class="glyph-cell" style="left:10mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">€</div>
+        <div class="glyph-code">U+20AC</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">$</div>
+        <div class="glyph-code">U+0024</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">£</div>
+        <div class="glyph-code">U+00A3</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">°</div>
+        <div class="glyph-code">U+00B0</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">§</div>
+        <div class="glyph-code">U+00A7</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">^</div>
+        <div class="glyph-code">U+005E</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">~</div>
+        <div class="glyph-code">U+007E</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">©</div>
+        <div class="glyph-code">U+00A9</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">®</div>
+        <div class="glyph-code">U+00AE</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">™</div>
+        <div class="glyph-code">U+2122</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">×</div>
+        <div class="glyph-code">U+00D7</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">÷</div>
+        <div class="glyph-code">U+00F7</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">ä</div>
+        <div class="glyph-code">U+00E4</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">ö</div>
+        <div class="glyph-code">U+00F6</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">ü</div>
+        <div class="glyph-code">U+00FC</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Ä</div>
+        <div class="glyph-code">U+00C4</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Ö</div>
+        <div class="glyph-code">U+00D6</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Ü</div>
+        <div class="glyph-code">U+00DC</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">ß</div>
+        <div class="glyph-code">U+00DF</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">é</div>
+        <div class="glyph-code">U+00E9</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">è</div>
+        <div class="glyph-code">U+00E8</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">ê</div>
+        <div class="glyph-code">U+00EA</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">á</div>
+        <div class="glyph-code">U+00E1</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">à</div>
+        <div class="glyph-code">U+00E0</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">â</div>
+        <div class="glyph-code">U+00E2</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    </div>
+      </article>
+    
+      <article class="sheet-page" data-page="6">
+        
+    <header class="sheet-header">
+      <div>
+        <h1>Handwriting font sheet</h1>
+        <p>German and accents / Spacing - write each glyph once in black ink</p>
+      </div>
+      <div class="page-number">Page 6 / 7</div>
+    </header>
+  
+        <div class="grid-layer">
+      <section class="glyph-cell" style="left:10mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">ó</div>
+        <div class="glyph-code">U+00F3</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">ò</div>
+        <div class="glyph-code">U+00F2</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">ô</div>
+        <div class="glyph-code">U+00F4</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">í</div>
+        <div class="glyph-code">U+00ED</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:36mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">ì</div>
+        <div class="glyph-code">U+00EC</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">î</div>
+        <div class="glyph-code">U+00EE</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">ñ</div>
+        <div class="glyph-code">U+00F1</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">ç</div>
+        <div class="glyph-code">U+00E7</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">É</div>
+        <div class="glyph-code">U+00C9</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:86.4mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">È</div>
+        <div class="glyph-code">U+00C8</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Ê</div>
+        <div class="glyph-code">U+00CA</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Á</div>
+        <div class="glyph-code">U+00C1</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">À</div>
+        <div class="glyph-code">U+00C0</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Â</div>
+        <div class="glyph-code">U+00C2</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:136.8mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Ó</div>
+        <div class="glyph-code">U+00D3</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Ò</div>
+        <div class="glyph-code">U+00D2</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Ô</div>
+        <div class="glyph-code">U+00D4</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Í</div>
+        <div class="glyph-code">U+00CD</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:125.80000000000001mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Ì</div>
+        <div class="glyph-code">U+00CC</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:164.4mm;top:187.2mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Î</div>
+        <div class="glyph-code">U+00CE</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:10mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Ñ</div>
+        <div class="glyph-code">U+00D1</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:48.6mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">Ç</div>
+        <div class="glyph-code">U+00C7</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        
+      </section>
+    
+      <section class="glyph-cell" style="left:87.2mm;top:237.6mm;width:35.6mm;height:47.4mm;">
+        <div class="glyph-label">space</div>
+        <div class="glyph-code">U+0020</div>
+        <div class="guide cap"></div>
+        <div class="guide x-height"></div>
+        <div class="guide baseline"></div>
+        <div class="guide descender"></div>
+        <div class="space-brackets"><span></span><span></span></div><div class="space-note">leave blank</div>
+      </section>
+    </div>
+      </article>
+    
+    
+    <article class="sheet-page" data-page="7">
+      
+    <header class="sheet-header">
+      <div>
+        <h1>Handwriting font sheet</h1>
+        <p>Spacing and rhythm samples - write the full text on each line</p>
+      </div>
+      <div class="page-number">Page 7 / 7</div>
+    </header>
+  
+      <div class="grid-layer">
+        <section class="sample-row" style="left:10mm;top:38mm;width:190mm;height:23.88888888888889mm;">
+          <div class="sample-label">Your name here</div>
+          <div class="sample-guide cap"></div>
+          <div class="sample-guide x-height"></div>
+          <div class="sample-guide baseline"></div>
+          <div class="sample-guide descender"></div>
+        </section>
+      
+        <section class="sample-row" style="left:10mm;top:65.88888888888889mm;width:190mm;height:23.88888888888889mm;">
+          <div class="sample-label">Hamburgefonts</div>
+          <div class="sample-guide cap"></div>
+          <div class="sample-guide x-height"></div>
+          <div class="sample-guide baseline"></div>
+          <div class="sample-guide descender"></div>
+        </section>
+      
+        <section class="sample-row" style="left:10mm;top:93.77777777777777mm;width:190mm;height:23.88888888888889mm;">
+          <div class="sample-label">minimum</div>
+          <div class="sample-guide cap"></div>
+          <div class="sample-guide x-height"></div>
+          <div class="sample-guide baseline"></div>
+          <div class="sample-guide descender"></div>
+        </section>
+      
+        <section class="sample-row" style="left:10mm;top:121.66666666666667mm;width:190mm;height:23.88888888888889mm;">
+          <div class="sample-label">AVATAR</div>
+          <div class="sample-guide cap"></div>
+          <div class="sample-guide x-height"></div>
+          <div class="sample-guide baseline"></div>
+          <div class="sample-guide descender"></div>
+        </section>
+      
+        <section class="sample-row" style="left:10mm;top:149.55555555555554mm;width:190mm;height:23.88888888888889mm;">
+          <div class="sample-label">Ill 11 OO 00</div>
+          <div class="sample-guide cap"></div>
+          <div class="sample-guide x-height"></div>
+          <div class="sample-guide baseline"></div>
+          <div class="sample-guide descender"></div>
+        </section>
+      
+        <section class="sample-row" style="left:10mm;top:177.44444444444446mm;width:190mm;height:23.88888888888889mm;">
+          <div class="sample-label">Pack my box with five dozen liquor jugs.</div>
+          <div class="sample-guide cap"></div>
+          <div class="sample-guide x-height"></div>
+          <div class="sample-guide baseline"></div>
+          <div class="sample-guide descender"></div>
+        </section>
+      
+        <section class="sample-row" style="left:10mm;top:205.33333333333334mm;width:190mm;height:23.88888888888889mm;">
+          <div class="sample-label">Victor jagt zwölf Boxkämpfer quer über den Sylter Deich.</div>
+          <div class="sample-guide cap"></div>
+          <div class="sample-guide x-height"></div>
+          <div class="sample-guide baseline"></div>
+          <div class="sample-guide descender"></div>
+        </section>
+      
+        <section class="sample-row" style="left:10mm;top:233.22222222222223mm;width:190mm;height:23.88888888888889mm;">
+          <div class="sample-label">ÄÖÜ äöü ß éèê ñ ç</div>
+          <div class="sample-guide cap"></div>
+          <div class="sample-guide x-height"></div>
+          <div class="sample-guide baseline"></div>
+          <div class="sample-guide descender"></div>
+        </section>
+      
+        <section class="sample-row" style="left:10mm;top:261.1111111111111mm;width:190mm;height:23.88888888888889mm;">
+          <div class="sample-label">0123456789 €$£ @#&amp;</div>
+          <div class="sample-guide cap"></div>
+          <div class="sample-guide x-height"></div>
+          <div class="sample-guide baseline"></div>
+          <div class="sample-guide descender"></div>
+        </section>
+      </div>
+    </article>
+  
+  </body>
+</html>

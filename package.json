@@ -1,0 +1,14 @@
+{
+  "name": "handwriting-font-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate:sheet": "node scripts/generate-sheet.mjs",
+    "build:font": "python3 scripts/build-font.py",
+    "check": "node --check scripts/generate-sheet.mjs && python3 -m py_compile scripts/build-font.py"
+  },
+  "dependencies": {
+    "puppeteer": "^24.37.5"
+  }
+}

@@ -1,0 +1,2837 @@
+{
+  "name": "Handwriting font sheet",
+  "generatedAt": "2026-05-30T11:04:02.350Z",
+  "pageSizeMm": {
+    "width": 210,
+    "height": 297
+  },
+  "grid": {
+    "columns": 5,
+    "rows": 5,
+    "cellWidthMm": 35.6,
+    "cellHeightMm": 47.4,
+    "gapXmm": 3,
+    "gapYmm": 3,
+    "topMm": 36,
+    "leftMm": 10
+  },
+  "output": {
+    "html": "templates/handwriting-font-sheets.html",
+    "pdf": "templates/handwriting-font-sheets.pdf",
+    "previews": "build/previews"
+  },
+  "cells": [
+    {
+      "page": 1,
+      "glyph": "a",
+      "label": "a",
+      "codepoint": "U+0061",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 10,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "b",
+      "label": "b",
+      "codepoint": "U+0062",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "c",
+      "label": "c",
+      "codepoint": "U+0063",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "d",
+      "label": "d",
+      "codepoint": "U+0064",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "e",
+      "label": "e",
+      "codepoint": "U+0065",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "f",
+      "label": "f",
+      "codepoint": "U+0066",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 10,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "g",
+      "label": "g",
+      "codepoint": "U+0067",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "h",
+      "label": "h",
+      "codepoint": "U+0068",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "i",
+      "label": "i",
+      "codepoint": "U+0069",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "j",
+      "label": "j",
+      "codepoint": "U+006A",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "k",
+      "label": "k",
+      "codepoint": "U+006B",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 10,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "l",
+      "label": "l",
+      "codepoint": "U+006C",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "m",
+      "label": "m",
+      "codepoint": "U+006D",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "n",
+      "label": "n",
+      "codepoint": "U+006E",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "o",
+      "label": "o",
+      "codepoint": "U+006F",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "p",
+      "label": "p",
+      "codepoint": "U+0070",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 10,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "q",
+      "label": "q",
+      "codepoint": "U+0071",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "r",
+      "label": "r",
+      "codepoint": "U+0072",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "s",
+      "label": "s",
+      "codepoint": "U+0073",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "t",
+      "label": "t",
+      "codepoint": "U+0074",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "u",
+      "label": "u",
+      "codepoint": "U+0075",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 10,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "v",
+      "label": "v",
+      "codepoint": "U+0076",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "w",
+      "label": "w",
+      "codepoint": "U+0077",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "x",
+      "label": "x",
+      "codepoint": "U+0078",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 1,
+      "glyph": "y",
+      "label": "y",
+      "codepoint": "U+0079",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "z",
+      "label": "z",
+      "codepoint": "U+007A",
+      "group": "Lowercase",
+      "boundsMm": {
+        "x": 10,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "A",
+      "label": "A",
+      "codepoint": "U+0041",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "B",
+      "label": "B",
+      "codepoint": "U+0042",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "C",
+      "label": "C",
+      "codepoint": "U+0043",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "D",
+      "label": "D",
+      "codepoint": "U+0044",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "E",
+      "label": "E",
+      "codepoint": "U+0045",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 10,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "F",
+      "label": "F",
+      "codepoint": "U+0046",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "G",
+      "label": "G",
+      "codepoint": "U+0047",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "H",
+      "label": "H",
+      "codepoint": "U+0048",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "I",
+      "label": "I",
+      "codepoint": "U+0049",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "J",
+      "label": "J",
+      "codepoint": "U+004A",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 10,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "K",
+      "label": "K",
+      "codepoint": "U+004B",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "L",
+      "label": "L",
+      "codepoint": "U+004C",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "M",
+      "label": "M",
+      "codepoint": "U+004D",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "N",
+      "label": "N",
+      "codepoint": "U+004E",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "O",
+      "label": "O",
+      "codepoint": "U+004F",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 10,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "P",
+      "label": "P",
+      "codepoint": "U+0050",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "Q",
+      "label": "Q",
+      "codepoint": "U+0051",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "R",
+      "label": "R",
+      "codepoint": "U+0052",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "S",
+      "label": "S",
+      "codepoint": "U+0053",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "T",
+      "label": "T",
+      "codepoint": "U+0054",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 10,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "U",
+      "label": "U",
+      "codepoint": "U+0055",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "V",
+      "label": "V",
+      "codepoint": "U+0056",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "W",
+      "label": "W",
+      "codepoint": "U+0057",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 2,
+      "glyph": "X",
+      "label": "X",
+      "codepoint": "U+0058",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "Y",
+      "label": "Y",
+      "codepoint": "U+0059",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 10,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "Z",
+      "label": "Z",
+      "codepoint": "U+005A",
+      "group": "Uppercase",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "0",
+      "label": "0",
+      "codepoint": "U+0030",
+      "group": "Digits",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "1",
+      "label": "1",
+      "codepoint": "U+0031",
+      "group": "Digits",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "2",
+      "label": "2",
+      "codepoint": "U+0032",
+      "group": "Digits",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "3",
+      "label": "3",
+      "codepoint": "U+0033",
+      "group": "Digits",
+      "boundsMm": {
+        "x": 10,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "4",
+      "label": "4",
+      "codepoint": "U+0034",
+      "group": "Digits",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "5",
+      "label": "5",
+      "codepoint": "U+0035",
+      "group": "Digits",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "6",
+      "label": "6",
+      "codepoint": "U+0036",
+      "group": "Digits",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "7",
+      "label": "7",
+      "codepoint": "U+0037",
+      "group": "Digits",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "8",
+      "label": "8",
+      "codepoint": "U+0038",
+      "group": "Digits",
+      "boundsMm": {
+        "x": 10,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "9",
+      "label": "9",
+      "codepoint": "U+0039",
+      "group": "Digits",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": ".",
+      "label": ".",
+      "codepoint": "U+002E",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": ",",
+      "label": ",",
+      "codepoint": "U+002C",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": ":",
+      "label": ":",
+      "codepoint": "U+003A",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": ";",
+      "label": ";",
+      "codepoint": "U+003B",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 10,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "!",
+      "label": "!",
+      "codepoint": "U+0021",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "?",
+      "label": "?",
+      "codepoint": "U+003F",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "'",
+      "label": "'",
+      "codepoint": "U+0027",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "\"",
+      "label": "\"",
+      "codepoint": "U+0022",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "`",
+      "label": "`",
+      "codepoint": "U+0060",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 10,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "‘",
+      "label": "‘",
+      "codepoint": "U+2018",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "’",
+      "label": "’",
+      "codepoint": "U+2019",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "“",
+      "label": "“",
+      "codepoint": "U+201C",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 3,
+      "glyph": "”",
+      "label": "”",
+      "codepoint": "U+201D",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "-",
+      "label": "-",
+      "codepoint": "U+002D",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 10,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "–",
+      "label": "–",
+      "codepoint": "U+2013",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "—",
+      "label": "—",
+      "codepoint": "U+2014",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "_",
+      "label": "_",
+      "codepoint": "U+005F",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "(",
+      "label": "(",
+      "codepoint": "U+0028",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": ")",
+      "label": ")",
+      "codepoint": "U+0029",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 10,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "[",
+      "label": "[",
+      "codepoint": "U+005B",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "]",
+      "label": "]",
+      "codepoint": "U+005D",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "{",
+      "label": "{",
+      "codepoint": "U+007B",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "}",
+      "label": "}",
+      "codepoint": "U+007D",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "/",
+      "label": "/",
+      "codepoint": "U+002F",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 10,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "\\",
+      "label": "\\",
+      "codepoint": "U+005C",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "|",
+      "label": "|",
+      "codepoint": "U+007C",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "…",
+      "label": "…",
+      "codepoint": "U+2026",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "•",
+      "label": "•",
+      "codepoint": "U+2022",
+      "group": "Punctuation",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "@",
+      "label": "@",
+      "codepoint": "U+0040",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 10,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "#",
+      "label": "#",
+      "codepoint": "U+0023",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "&",
+      "label": "&",
+      "codepoint": "U+0026",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "*",
+      "label": "*",
+      "codepoint": "U+002A",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "+",
+      "label": "+",
+      "codepoint": "U+002B",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "=",
+      "label": "=",
+      "codepoint": "U+003D",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 10,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "<",
+      "label": "<",
+      "codepoint": "U+003C",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": ">",
+      "label": ">",
+      "codepoint": "U+003E",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "%",
+      "label": "%",
+      "codepoint": "U+0025",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 4,
+      "glyph": "‰",
+      "label": "‰",
+      "codepoint": "U+2030",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "€",
+      "label": "€",
+      "codepoint": "U+20AC",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 10,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "$",
+      "label": "$",
+      "codepoint": "U+0024",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "£",
+      "label": "£",
+      "codepoint": "U+00A3",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "°",
+      "label": "°",
+      "codepoint": "U+00B0",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "§",
+      "label": "§",
+      "codepoint": "U+00A7",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "^",
+      "label": "^",
+      "codepoint": "U+005E",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 10,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "~",
+      "label": "~",
+      "codepoint": "U+007E",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "©",
+      "label": "©",
+      "codepoint": "U+00A9",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "®",
+      "label": "®",
+      "codepoint": "U+00AE",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "™",
+      "label": "™",
+      "codepoint": "U+2122",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "×",
+      "label": "×",
+      "codepoint": "U+00D7",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 10,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "÷",
+      "label": "÷",
+      "codepoint": "U+00F7",
+      "group": "Symbols",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "ä",
+      "label": "ä",
+      "codepoint": "U+00E4",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "ö",
+      "label": "ö",
+      "codepoint": "U+00F6",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "ü",
+      "label": "ü",
+      "codepoint": "U+00FC",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "Ä",
+      "label": "Ä",
+      "codepoint": "U+00C4",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 10,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "Ö",
+      "label": "Ö",
+      "codepoint": "U+00D6",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "Ü",
+      "label": "Ü",
+      "codepoint": "U+00DC",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "ß",
+      "label": "ß",
+      "codepoint": "U+00DF",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "é",
+      "label": "é",
+      "codepoint": "U+00E9",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "è",
+      "label": "è",
+      "codepoint": "U+00E8",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 10,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "ê",
+      "label": "ê",
+      "codepoint": "U+00EA",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "á",
+      "label": "á",
+      "codepoint": "U+00E1",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "à",
+      "label": "à",
+      "codepoint": "U+00E0",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 5,
+      "glyph": "â",
+      "label": "â",
+      "codepoint": "U+00E2",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "ó",
+      "label": "ó",
+      "codepoint": "U+00F3",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 10,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "ò",
+      "label": "ò",
+      "codepoint": "U+00F2",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "ô",
+      "label": "ô",
+      "codepoint": "U+00F4",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "í",
+      "label": "í",
+      "codepoint": "U+00ED",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "ì",
+      "label": "ì",
+      "codepoint": "U+00EC",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 36,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "î",
+      "label": "î",
+      "codepoint": "U+00EE",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 10,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "ñ",
+      "label": "ñ",
+      "codepoint": "U+00F1",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "ç",
+      "label": "ç",
+      "codepoint": "U+00E7",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "É",
+      "label": "É",
+      "codepoint": "U+00C9",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "È",
+      "label": "È",
+      "codepoint": "U+00C8",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 86.4,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "Ê",
+      "label": "Ê",
+      "codepoint": "U+00CA",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 10,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "Á",
+      "label": "Á",
+      "codepoint": "U+00C1",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "À",
+      "label": "À",
+      "codepoint": "U+00C0",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "Â",
+      "label": "Â",
+      "codepoint": "U+00C2",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "Ó",
+      "label": "Ó",
+      "codepoint": "U+00D3",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 136.8,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "Ò",
+      "label": "Ò",
+      "codepoint": "U+00D2",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 10,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "Ô",
+      "label": "Ô",
+      "codepoint": "U+00D4",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "Í",
+      "label": "Í",
+      "codepoint": "U+00CD",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "Ì",
+      "label": "Ì",
+      "codepoint": "U+00CC",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 125.8,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "Î",
+      "label": "Î",
+      "codepoint": "U+00CE",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 164.4,
+        "y": 187.2,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "Ñ",
+      "label": "Ñ",
+      "codepoint": "U+00D1",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 10,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": "Ç",
+      "label": "Ç",
+      "codepoint": "U+00C7",
+      "group": "German and accents",
+      "boundsMm": {
+        "x": 48.6,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    },
+    {
+      "page": 6,
+      "glyph": " ",
+      "label": "space",
+      "codepoint": "U+0020",
+      "group": "Spacing",
+      "boundsMm": {
+        "x": 87.2,
+        "y": 237.6,
+        "width": 35.6,
+        "height": 47.4
+      },
+      "guideLinesMmFromCellTop": {
+        "capHeight": 15,
+        "xHeight": 24,
+        "baseline": 34,
+        "descender": 41
+      }
+    }
+  ]
+}
